@@ -64,6 +64,7 @@ cd backend
 
 ## Deployment (Render + Vercel)
 
+To view the site go through:https://frontend-pi-taupe-72.vercel.app/
 - **Backend on Render:** Root Directory `backend`, Build `pip install -r requirements.txt`, Start `uvicorn app.main:app --host 0.0.0.0 --port $PORT`.
 - **Frontend on Vercel:** Root Directory `frontend`, Framework `Vite`, Build `npm run build`, Output `dist`, Env `VITE_API_URL=https://<your-render-service>.onrender.com`.
 

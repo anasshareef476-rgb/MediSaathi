@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bgC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05B084" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#03694e" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="28" fill="url(#bgC)"/>
+  <!-- Cold Chain Carrier Box -->
+  <g transform="translate(86 84)">
+    <path d="M90 0h128c14 0 24 10 24 24v18H66V24C66 10 76 0 90 0Z" stroke="#ffffff" stroke-opacity="0.85" stroke-width="8" fill="none"/>
+    <rect y="36" width="308" height="176" rx="24" fill="#ffffff" fill-opacity="0.92" stroke="#05B084" stroke-width="2.5"/>
+    <rect y="36" width="308" height="44" rx="18" fill="#05B084"/>
+    <!-- Medical Cross -->
+    <rect x="26" y="106" width="68" height="68" rx="16" fill="#05B084" fill-opacity="0.14"/>
+    <path d="M60 122v36M42 140h36" stroke="#05B084" stroke-width="7" stroke-linecap="round"/>
+    <!-- Telemetry Readout -->
+    <rect x="114" y="106" width="166" height="68" rx="14" fill="#F1EDEA"/>
+    <circle cx="136" cy="128" r="6" fill="#05B084"/>
+    <text x="150" y="133" fill="#13221d" font-family="Manrope, sans-serif" font-size="14" font-weight="800">2.4°C · OPTIMAL</text>
+    <text x="130" y="156" fill="#54665f" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">Cold-Chain Protected · FEFO</text>
+  </g>
+</svg>

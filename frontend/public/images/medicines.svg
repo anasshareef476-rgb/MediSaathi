@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05B084" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F1EDEA" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="vialG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#d5f5eb" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="28" fill="url(#bgM)"/>
+  <circle cx="380" cy="78" r="56" fill="#05B084" fill-opacity="0.16"/>
+  <circle cx="96" cy="290" r="72" fill="#05B084" fill-opacity="0.12"/>
+  <!-- Blister Pack -->
+  <g transform="translate(58 106) rotate(-8)">
+    <rect width="150" height="190" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#05B084" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="42" cy="44" r="14" fill="#05B084" fill-opacity="0.22" stroke="#05B084" stroke-width="2"/>
+    <circle cx="108" cy="44" r="14" fill="#05B084" fill-opacity="0.22" stroke="#05B084" stroke-width="2"/>
+    <circle cx="42" cy="95" r="14" fill="#05B084" fill-opacity="0.22" stroke="#05B084" stroke-width="2"/>
+    <circle cx="108" cy="95" r="14" fill="#05B084" fill-opacity="0.22" stroke="#05B084" stroke-width="2"/>
+    <circle cx="42" cy="146" r="14" fill="#05B084" fill-opacity="0.22" stroke="#05B084" stroke-width="2"/>
+    <circle cx="108" cy="146" r="14" fill="#05B084" fill-opacity="0.22" stroke="#05B084" stroke-width="2"/>
+  </g>
+  <!-- Sterile Vial 1 -->
+  <g transform="translate(232 76)">
+    <rect x="24" y="0" width="44" height="18" rx="5" fill="#05B084"/>
+    <rect x="18" y="18" width="56" height="14" rx="4" fill="#cbd5e1"/>
+    <rect x="6" y="32" width="80" height="156" rx="16" fill="url(#vialG)" stroke="#05B084" stroke-width="2"/>
+    <rect x="6" y="112" width="80" height="76" rx="16" fill="#05B084" fill-opacity="0.28"/>
+    <rect x="18" y="64" width="56" height="44" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+    <path d="M46 74v24M34 86h24" stroke="#05B084" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Ampoule 2 -->
+  <g transform="translate(342 126)">
+    <rect x="16" y="0" width="32" height="14" rx="4" fill="#038a67"/>
+    <rect x="4" y="14" width="56" height="118" rx="14" fill="url(#vialG)" stroke="#05B084" stroke-width="2"/>
+    <rect x="4" y="72" width="56" height="60" rx="14" fill="#05B084" fill-opacity="0.35"/>
+    <rect x="14" y="36" width="36" height="24" rx="4" fill="#ffffff" fill-opacity="0.9"/>
+  </g>
+</svg>

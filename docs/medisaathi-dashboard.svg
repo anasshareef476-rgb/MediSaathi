@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" fill="none">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1EDEA"/>
+      <stop offset="100%" stop-color="#e3efe9"/>
+    </linearGradient>
+    <linearGradient id="sideG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1c17"/>
+      <stop offset="100%" stop-color="#06120e"/>
+    </linearGradient>
+    <linearGradient id="emG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05B084"/>
+      <stop offset="100%" stop-color="#038a67"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="680" rx="24" fill="url(#bgD)"/>
+  <circle cx="1040" cy="90" r="180" fill="#05B084" fill-opacity="0.12"/>
+  <circle cx="380" cy="600" r="160" fill="#05B084" fill-opacity="0.08"/>
+
+  <!-- Sidebar -->
+  <rect x="20" y="20" width="220" height="640" rx="20" fill="url(#sideG)"/>
+  <rect x="42" y="46" width="34" height="34" rx="10" fill="url(#emG)"/>
+  <text x="53" y="69" fill="#ffffff" font-family="Manrope, sans-serif" font-size="18" font-weight="800">M</text>
+  <text x="86" y="61" fill="#ffffff" font-family="Manrope, sans-serif" font-size="16" font-weight="800">MediSaathi</text>
+  <text x="86" y="76" fill="#8cb2a4" font-family="DM Sans, sans-serif" font-size="9">Predict. Prevent. Protect.</text>
+
+  <!-- Nav Items -->
+  <rect x="34" y="114" width="192" height="38" rx="10" fill="#05B084" fill-opacity="0.24"/>
+  <rect x="34" y="114" width="4" height="38" rx="2" fill="#05B084"/>
+  <text x="52" y="138" fill="#ffffff" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Command center</text>
+  <text x="52" y="178" fill="#9ab5ab" font-family="DM Sans, sans-serif" font-size="12">Redistribution map</text>
+  <text x="52" y="214" fill="#9ab5ab" font-family="DM Sans, sans-serif" font-size="12">Digital twin</text>
+  <text x="52" y="250" fill="#9ab5ab" font-family="DM Sans, sans-serif" font-size="12">Inventory health</text>
+  <text x="52" y="286" fill="#9ab5ab" font-family="DM Sans, sans-serif" font-size="12">Transfers &amp; intel</text>
+
+  <!-- Sidebar status -->
+  <rect x="34" y="546" width="192" height="52" rx="12" fill="#05B084" fill-opacity="0.12" stroke="#05B084" stroke-opacity="0.3"/>
+  <circle cx="54" cy="572" r="5" fill="#05B084"/>
+  <text x="68" y="569" fill="#e2f3ed" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">System healthy</text>
+  <text x="68" y="584" fill="#7fa396" font-family="DM Sans, sans-serif" font-size="9">9 of 9 Indian cities online</text>
+
+  <!-- Header -->
+  <rect x="260" y="20" width="920" height="58" rx="16" fill="#ffffff" fill-opacity="0.72" stroke="#ffffff"/>
+  <text x="284" y="54" fill="#13221d" font-family="Manrope, sans-serif" font-size="14" font-weight="800">India Health Supply Network · Early-Warning Command Center</text>
+  <rect x="1030" y="34" width="130" height="30" rx="8" fill="url(#emG)"/>
+  <text x="1050" y="53" fill="#ffffff" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">Morning Brief</text>
+
+  <!-- KPI Cards -->
+  <rect x="260" y="96" width="218" height="96" rx="16" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff"/>
+  <text x="278" y="122" fill="#54665f" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">Facilities monitored</text>
+  <text x="278" y="156" fill="#13221d" font-family="Manrope, sans-serif" font-size="28" font-weight="800">9</text>
+  <text x="278" y="176" fill="#05B084" font-family="DM Sans, sans-serif" font-size="10" font-weight="700">100% India reporting</text>
+
+  <rect x="494" y="96" width="218" height="96" rx="16" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff"/>
+  <text x="512" y="122" fill="#54665f" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">Stockout risks</text>
+  <text x="512" y="156" fill="#e11d48" font-family="Manrope, sans-serif" font-size="28" font-weight="800">8</text>
+  <text x="512" y="176" fill="#e11d48" font-family="DM Sans, sans-serif" font-size="10" font-weight="700">4 critical today</text>
+
+  <rect x="728" y="96" width="218" height="96" rx="16" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff"/>
+  <text x="746" y="122" fill="#54665f" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">Savings projected</text>
+  <text x="746" y="156" fill="#05B084" font-family="Manrope, sans-serif" font-size="28" font-weight="800">₹14,280</text>
+  <text x="746" y="176" fill="#05B084" font-family="DM Sans, sans-serif" font-size="10" font-weight="700">9 FEFO transfers ready</text>
+
+  <rect x="962" y="96" width="218" height="96" rx="16" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff"/>
+  <text x="980" y="122" fill="#54665f" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">Model confidence</text>
+  <text x="980" y="156" fill="#13221d" font-family="Manrope, sans-serif" font-size="28" font-weight="800">91%</text>
+  <text x="980" y="176" fill="#05B084" font-family="DM Sans, sans-serif" font-size="10" font-weight="700">GBR 21-day forecast</text>
+
+  <!-- Left Panel: Priority Queue -->
+  <rect x="260" y="210" width="520" height="450" rx="18" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff"/>
+  <text x="282" y="242" fill="#05B084" font-family="DM Sans, sans-serif" font-size="9" font-weight="800">PRIORITY QUEUE</text>
+  <text x="282" y="264" fill="#13221d" font-family="Manrope, sans-serif" font-size="17" font-weight="800">Essential Indian Medicines at Risk</text>
+
+  <rect x="280" y="286" width="480" height="62" rx="12" fill="#F1EDEA" fill-opacity="0.7"/>
+  <circle cx="304" cy="317" r="7" fill="#e11d48"/>
+  <text x="322" y="313" fill="#13221d" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Paracetamol 650mg (Dolo-650)</text>
+  <text x="322" y="330" fill="#54665f" font-family="DM Sans, sans-serif" font-size="10">Jaipur Rural PHC · 1.9 days left</text>
+  <rect x="690" y="304" width="54" height="24" rx="6" fill="#e11d48" fill-opacity="0.14"/>
+  <text x="703" y="320" fill="#e11d48" font-family="DM Sans, sans-serif" font-size="11" font-weight="800">92%</text>
+
+  <rect x="280" y="362" width="480" height="62" rx="12" fill="#F1EDEA" fill-opacity="0.7"/>
+  <circle cx="304" cy="393" r="7" fill="#e11d48"/>
+  <text x="322" y="389" fill="#13221d" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">ORS + Zinc (Electral Co-Pack)</text>
+  <text x="322" y="406" fill="#54665f" font-family="DM Sans, sans-serif" font-size="10">Ranchi Tribal Sub-Centre · 2.6 days left</text>
+  <rect x="690" y="380" width="54" height="24" rx="6" fill="#e11d48" fill-opacity="0.14"/>
+  <text x="703" y="396" fill="#e11d48" font-family="DM Sans, sans-serif" font-size="11" font-weight="800">89%</text>
+
+  <rect x="280" y="438" width="480" height="62" rx="12" fill="#F1EDEA" fill-opacity="0.7"/>
+  <circle cx="304" cy="469" r="7" fill="#e11d48"/>
+  <text x="322" y="465" fill="#13221d" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Oxytocin 10 IU/ml (Syntocinon)</text>
+  <text x="322" y="482" fill="#54665f" font-family="DM Sans, sans-serif" font-size="10">Assam (Guwahati) PHC · 3.4 days left</text>
+  <rect x="690" y="456" width="54" height="24" rx="6" fill="#e11d48" fill-opacity="0.14"/>
+  <text x="703" y="472" fill="#e11d48" font-family="DM Sans, sans-serif" font-size="11" font-weight="800">84%</text>
+
+  <rect x="280" y="514" width="480" height="62" rx="12" fill="#F1EDEA" fill-opacity="0.7"/>
+  <circle cx="304" cy="545" r="7" fill="#f59e0b"/>
+  <text x="322" y="541" fill="#13221d" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Metformin + Glimepiride (Glycomet)</text>
+  <text x="322" y="558" fill="#54665f" font-family="DM Sans, sans-serif" font-size="10">Hyderabad Deccan Hospital · 5.2 days left</text>
+  <rect x="690" y="532" width="54" height="24" rx="6" fill="#f59e0b" fill-opacity="0.16"/>
+  <text x="703" y="548" fill="#b45309" font-family="DM Sans, sans-serif" font-size="11" font-weight="800">68%</text>
+
+  <!-- Right Panel: India Redistribution & Forecast -->
+  <rect x="798" y="210" width="382" height="450" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#ffffff"/>
+  <text x="820" y="242" fill="#05B084" font-family="DM Sans, sans-serif" font-size="9" font-weight="800">EXPLAINABLE AI &amp; INDIA MAP</text>
+  <text x="820" y="264" fill="#13221d" font-family="Manrope, sans-serif" font-size="17" font-weight="800">21-Day Stock Depletion</text>
+
+  <rect x="820" y="284" width="338" height="164" rx="14" fill="#F1EDEA"/>
+  <path d="M840 320 C900 328 940 358 990 385 S1080 420 1138 428" stroke="#05B084" stroke-width="4" fill="none"/>
+  <path d="M840 422H1138" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="990" cy="385" r="6" fill="#ffffff" stroke="#e11d48" stroke-width="3"/>
+
+  <text x="820" y="478" fill="#13221d" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">Lead-Time Coverage Gap · 67%</text>
+  <rect x="820" y="488" width="338" height="7" rx="4" fill="#e2e8ed"/>
+  <rect x="820" y="488" width="226" height="7" rx="4" fill="url(#emG)"/>
+
+  <text x="820" y="520" fill="#13221d" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">Demand Velocity &amp; Seasonality · 21%</text>
+  <rect x="820" y="530" width="338" height="7" rx="4" fill="#e2e8ed"/>
+  <rect x="820" y="530" width="84" height="7" rx="4" fill="#05B084"/>
+
+  <rect x="820" y="566" width="338" height="72" rx="12" fill="#05B084" fill-opacity="0.12" stroke="#05B084" stroke-opacity="0.3"/>
+  <text x="838" y="592" fill="#03694e" font-family="DM Sans, sans-serif" font-size="11" font-weight="800">Recommended: Mumbai → Bengaluru / Jaipur</text>
+  <text x="838" y="612" fill="#54665f" font-family="DM Sans, sans-serif" font-size="10">1-Click FEFO Dispatch · Offline 2G Sync Ready</text>
+</svg>

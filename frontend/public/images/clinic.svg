@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" rx="28" fill="#05B084" fill-opacity="0.16"/>
+  <!-- Rural Clinic Tablet & Shelves -->
+  <g transform="translate(56 58)">
+    <!-- Shelf 1 -->
+    <rect x="0" y="0" width="368" height="14" rx="7" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="24" y="-34" width="36" height="34" rx="6" fill="#05B084"/>
+    <rect x="70" y="-42" width="42" height="42" rx="6" fill="#ffffff" fill-opacity="0.92"/>
+    <rect x="122" y="-30" width="34" height="30" rx="6" fill="#34d399"/>
+    <!-- Tablet Dashboard -->
+    <rect x="28" y="44" width="312" height="196" rx="20" fill="#0b1c17" stroke="#05B084" stroke-width="3"/>
+    <rect x="44" y="60" width="280" height="164" rx="12" fill="#F1EDEA"/>
+    <!-- Forecast Curve inside Tablet -->
+    <path d="M64 168 C108 156 142 122 184 128 S256 92 302 84" stroke="#05B084" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="302" cy="84" r="7" fill="#05B084"/>
+    <rect x="64" y="76" width="96" height="22" rx="6" fill="#05B084" fill-opacity="0.16"/>
+    <text x="74" y="91" fill="#03694e" font-family="Manrope, sans-serif" font-size="11" font-weight="800">21d FORECAST</text>
+    <text x="64" y="198" fill="#13221d" font-family="Manrope, sans-serif" font-size="13" font-weight="800">PHC Stockout Prevention · 2G Ready</text>
+  </g>
+</svg>
